@@ -77,7 +77,7 @@ Create ``mapsplice_test.job``:
    #!/bin/bash
    #BSUB -P hpc
    #BSUB -J mapsplice_test
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 4
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 02:00

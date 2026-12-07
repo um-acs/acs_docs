@@ -97,7 +97,7 @@ Example:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J module_test
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=1000]"
    #BSUB -W 00:30

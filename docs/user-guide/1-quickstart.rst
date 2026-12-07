@@ -18,7 +18,7 @@ LSF scheduler to run computational work on compute hosts.
      - 282
      - x86_64
      - General-purpose HPC
-     - ``general``
+     - ``normal``
    * - Triton
      - 72
      - IBM POWER9 (ppc64le)
@@ -59,7 +59,7 @@ In the commands below:
 
 - replace ``<username>`` with the username associated with your IDSC account;
 - replace ``<project>`` with your LSF project name; and
-- use ``general`` as ``<queue>`` on Pegasus or ``short`` on Triton.
+- use ``normal`` as ``<queue>`` on Pegasus or ``short`` on Triton.
 
 .. note::
 
@@ -258,7 +258,7 @@ the cluster:
    * - Cluster
      - Queue
    * - Pegasus
-     - ``general``
+     - ``normal``
    * - Triton
      - ``short``
 
@@ -375,7 +375,7 @@ LSF returns a job ID similar to:
 
 .. code-block:: text
 
-   Job <123456> is submitted to queue <general>.
+   Job <123456> is submitted to queue <normal>.
 
 On Triton, the queue name in the message will be ``short``.
 

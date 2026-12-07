@@ -23,21 +23,16 @@ Search available modules:
 
 ::
 
-   module avail conda
-   module avail miniforge
-   module avail anaconda
+   module avail mambaforge miniforge3 miniconda3 anaconda3
 
-Load the appropriate module:
+Load the Conda module of the cluster you are on:
 
-::
-
-   module load miniforge/<version>
-
-or:
+* Pegasus: ``module load mambaforge`` (the default version) or ``module load miniforge3``
+* Triton: ``module load miniconda3``
 
 ::
 
-   module load conda/<version>
+   module load mambaforge
 
 Check the command:
 
@@ -108,14 +103,14 @@ Example job script:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J conda_job
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 01:00
    #BSUB -o conda_job.%J.out
    #BSUB -e conda_job.%J.err
 
-   module load conda/<version>
+   module load mambaforge        # on Triton: module load miniconda3
 
    conda activate /scratch/<project>/$USER/conda/envs/myenv
 

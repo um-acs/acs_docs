@@ -66,7 +66,7 @@ Example job script:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J r_job
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 01:00

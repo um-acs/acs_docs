@@ -90,7 +90,7 @@ Create ``pegasus_mcmicro.config`` in the launch directory:
 
    process {
        executor = 'lsf'
-       queue = 'general'
+       queue = 'normal'
        clusterOptions = '-P hpc'
 
        cpus = 4

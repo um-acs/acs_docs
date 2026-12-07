@@ -20,7 +20,7 @@ available through the managed Pegasus JupyterHub service.
 The tested workflow uses:
 
 * Apptainer 1.0.2
-* The Pegasus ``general`` LSF queue
+* The Pegasus ``normal`` LSF queue
 * The official Jupyter ``minimal-notebook`` container image
 * Token-based browser authentication
 * SSH port forwarding through Pegasus
@@ -91,7 +91,7 @@ Run the following command on Pegasus:
 
    Start options:
      --project PROJECT   Default: hpc
-     --queue QUEUE       Default: general
+     --queue QUEUE       Default: normal
      --time HH:MM        Default: 04:00
      --cpus NUMBER       Default: 2
      --memory MB         Default: 4000 per CPU core
@@ -147,7 +147,7 @@ Run the following command on Pegasus:
    case "$command_name" in
        start)
            project="hpc"
-           queue="general"
+           queue="normal"
            walltime="04:00"
            cpus="2"
            memory="4000"
@@ -500,7 +500,7 @@ The default resource request is:
    * - Resource
      - Default
    * - Queue
-     - ``general``
+     - ``normal``
    * - Runtime
      - 4 hours
    * - CPU cores
@@ -553,7 +553,7 @@ request:
 
 .. code-block:: bash
 
-   pegasus-jupyter start       --project <project>       --queue general       --time 08:00       --cpus 4       --memory 6000
+   pegasus-jupyter start       --project <project>       --queue normal       --time 08:00       --cpus 4       --memory 6000
 
 The available options are:
 

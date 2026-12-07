@@ -63,7 +63,7 @@ provided.
    The current GROMACS installation is not usable on the tested Pegasus
    compute nodes.
 
-   LSF tests through the ``general`` queue failed before GROMACS could process
+   LSF tests on Pegasus compute nodes failed before GROMACS could process
    an input file because ``libblas.so.3`` and ``liblapack.so.3`` were missing
    from the compute-node environment.
 

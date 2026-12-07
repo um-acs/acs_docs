@@ -213,7 +213,7 @@ Minimal debug job:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J apptainer_debug
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=1000]"
    #BSUB -W 0:30

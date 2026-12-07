@@ -23,7 +23,7 @@ For testing, start an interactive LSF session first.
 
 ::
 
-   bsub -q general -P <project> -n 1 -R "rusage[mem=4000]" -W 1:00 -Is bash
+   bsub -q normal -P <project> -n 1 -R "rusage[mem=4000]" -W 1:00 -Is bash
 
 After the job starts on a compute node, load Apptainer and run your container:
 
@@ -61,7 +61,7 @@ Example:
 
 ::
 
-   bsub -q general -P <project> -n 1 -R "rusage[mem=4000]" -W 00:10 -Is bash -lc "module load apptainer/<version> && apptainer exec alpine_latest.sif cat /etc/os-release"
+   bsub -q normal -P <project> -n 1 -R "rusage[mem=4000]" -W 00:10 -Is bash -lc "module load apptainer/<version> && apptainer exec alpine_latest.sif cat /etc/os-release"
 
 For longer work, use a batch script instead.
 
@@ -80,7 +80,7 @@ Create a file named ``apptainer_cpu.job``:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J apptainer_cpu
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 1:00

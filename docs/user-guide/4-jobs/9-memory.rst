@@ -19,7 +19,7 @@ Big-memory nodes (bigmem)
 
 Queues and host spanning rules
 ------------------------------
-* ``normal`` and ``general``: **single-host only**
+* ``normal``: **single-host only**
   * Jobs in these queues **do not span multiple hosts**
   * Jobs should not exceed **16 cores** (fits a standard node)
 * ``parallel``: **multi-host allowed**
@@ -71,7 +71,7 @@ Controlling placement (single host vs multiple hosts)
 
 Single-host placement
 ---------------------
-Use ``span[hosts=1]`` when all tasks must run on one host (typical for ``normal``/``general``).
+Use ``span[hosts=1]`` when all tasks must run on one host (typical for ``normal``).
 
 Multi-host placement (parallel jobs)
 ------------------------------------
@@ -101,7 +101,7 @@ LSF will reserve ``MB_per_host`` on each host used by the job.
 Guidance by queue
 =================
 
-Queue: normal / general (single host only)
+Queue: normal (single host only)
 ------------------------------------------
 
 These queues do not span multiple hosts, so the job must fit on a single node.
@@ -124,7 +124,7 @@ Reserve 8 GB on one standard node::
 
 Reserve almost the full node memory (memory-heavy single-node work)::
 
-  bsub -q general -P <project> -n 16 -R "span[hosts=1] rusage[mem=32000]" my_program
+  bsub -q normal -P <project> -n 16 -R "span[hosts=1] rusage[mem=32000]" my_program
 
 Queue: parallel (multi-host allowed)
 ------------------------------------

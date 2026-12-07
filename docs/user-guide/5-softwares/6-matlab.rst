@@ -38,7 +38,7 @@ Start an interactive LSF shell before running MATLAB:
 
 .. code-block:: bash
 
-   bsub -P <project> -q general -Is -W 01:00 -n 1 
+   bsub -P <project> -q normal -Is -W 01:00 -n 1 
    -R "rusage[mem=4000]" bash
 
 After the job starts, load MATLAB:
@@ -80,7 +80,7 @@ A graphical session may be started using an X11-enabled LSF job:
 
 .. code-block:: bash
 
-   bsub -P <project> -q general -Is -XF -W 01:00 -n 1 \
+   bsub -P <project> -q normal -Is -XF -W 01:00 -n 1 \
       -R "rusage[mem=4000]" bash
 
 After the job starts:
@@ -108,7 +108,7 @@ Create a job script such as ``matlab_job.lsf``:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J matlab_job
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 01:00

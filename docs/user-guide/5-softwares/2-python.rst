@@ -94,7 +94,7 @@ Example job script:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J python_job
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 01:00
@@ -116,7 +116,7 @@ Example:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J python_venv_job
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 01:00

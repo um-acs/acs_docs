@@ -10,7 +10,7 @@ The tested environment uses:
 * Apptainer 1.0.2
 * R 4.6.0
 * RStudio Server 2026.04.0+526
-* The Pegasus `general` LSF queue
+* The Pegasus `normal` LSF queue
 * The following container image:
 
   .. code-block:: text
@@ -79,7 +79,7 @@ One-Time Setup
 
       Start options:
         --project PROJECT   Default: hpc
-        --queue QUEUE       Default: general
+        --queue QUEUE       Default: normal
         --time HH:MM        Default: 04:00
         --cpus NUMBER       Default: 2
         --memory MB         Default: 4000 per CPU core
@@ -139,7 +139,7 @@ One-Time Setup
       case "$command_name" in
           start)
               project="hpc"
-              queue="general"
+              queue="normal"
               walltime="04:00"
               cpus="2"
               memory="4000"
@@ -523,7 +523,7 @@ Start RStudio
 
 - The default resource request is:
 
-   - Queue => ``general``
+   - Queue => ``normal``
    - Runtime =>> 4 hours
    - CPU cores =>> 2
    - Memory =>> 4,000 MB per CPU core
@@ -561,7 +561,7 @@ memory request:
 
    pegasus-rstudio start 
    --project <project> 
-   --queue general 
+   --queue normal 
    --time 08:00 
    --cpus 4 
    --memory 6000
@@ -976,8 +976,8 @@ Example:
 .. code-block:: text
 
    JOBID   USER      STAT  QUEUE    EXEC_HOST  JOB_NAME
-   440027  username  RUN   general  2*n057     rstudio-username
-   440028  username  RUN   general  2*n054     rstudio-username
+   440027  username  RUN   normal   2*n057     rstudio-username
+   440028  username  RUN   normal   2*n054     rstudio-username
 
 Stop each old or unwanted RStudio job:
 

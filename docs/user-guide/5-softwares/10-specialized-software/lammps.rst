@@ -143,7 +143,7 @@ Create ``lammps_test.job``:
    #!/bin/bash
    #BSUB -P hpc
    #BSUB -J lammps_test
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=1000]"
    #BSUB -W 00:05

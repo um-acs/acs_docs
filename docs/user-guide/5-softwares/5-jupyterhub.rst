@@ -87,7 +87,7 @@ Start a CPU job:
 
 .. code-block:: bash
 
-   bsub -P <project> -q general -Is -W 02:00 -n 1 \
+   bsub -P <project> -q normal -Is -W 02:00 -n 1 \
       -R "rusage[mem=4000]" bash
 
 After the job starts, record the compute-node hostname:

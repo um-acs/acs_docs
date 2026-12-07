@@ -113,7 +113,7 @@ Create ``gaussian_test.job``:
    #!/bin/bash
    #BSUB -P hpc
    #BSUB -J gaussian_test
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=2000]"
    #BSUB -W 00:10

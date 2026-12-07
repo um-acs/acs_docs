@@ -42,7 +42,7 @@ Confirm the installation:
 Complete Pegasus Example
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-This example runs one Nextflow process through the LSF ``general`` queue.
+This example runs one Nextflow process through the LSF ``normal`` queue.
 
 The verified storage project is ``dssas`` and the verified LSF project is
 ``hpc``.
@@ -97,7 +97,7 @@ Create ``pegasus_lsf.config``:
    cat > pegasus_lsf.config <<'EOF'
    process {
        executor = 'lsf'
-       queue = 'general'
+       queue = 'normal'
        clusterOptions = '-P hpc'
 
        cpus = 1
@@ -154,7 +154,7 @@ to:
 
    hostname=n176
    job_id=442287
-   queue=general
+   queue=normal
    project=hpc
    allocated_cpus=1
 

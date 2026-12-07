@@ -161,7 +161,7 @@ Create ``apptainer_cpu_example.job``:
    #!/bin/bash
    #BSUB -P <project>
    #BSUB -J apptainer_cpu_example
-   #BSUB -q general
+   #BSUB -q normal
    #BSUB -n 1
    #BSUB -R "rusage[mem=4000]"
    #BSUB -W 00:30
