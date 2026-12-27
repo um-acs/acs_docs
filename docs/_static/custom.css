@@ -38,52 +38,14 @@
     white-space: nowrap;
 }
 
-
-/* Collapsible desktop sidebar */
-@media screen and (min-width: 769px) {
-    .wy-nav-side {
-        transition: transform 0.25s ease;
-    }
-
-    .wy-nav-content-wrap {
-        transition: margin-left 0.25s ease;
-    }
-
-    body.sidebar-collapsed .wy-nav-side {
-        transform: translateX(-100%);
-    }
-
-    body.sidebar-collapsed .wy-nav-content-wrap {
-        margin-left: 0;
-    }
-
-    #sidebar-toggle {
-        position: fixed;
-        top: 12px;
-        left: 304px;
-        z-index: 1000;
-
-        width: 36px;
-        height: 36px;
-        padding: 0;
-
-        border: 1px solid #ccc;
-        border-radius: 4px;
-        background: white;
-        color: #404040;
-
-        font-size: 24px;
-        cursor: pointer;
-        transition: left 0.25s ease;
-    }
-
-    body.sidebar-collapsed #sidebar-toggle {
-        left: 12px;
-    }
-}
-
-@media screen and (max-width: 768px) {
-    #sidebar-toggle {
-        display: none;
-    }
+/* Dark mode (Furo): readable status badges */
+body[data-theme="dark"] .status-available { background-color: #0d2e1a; color: #7fd99a; border-color: #1f5a33; }
+body[data-theme="dark"] .status-unavailable { background-color: #3a1210; color: #f28b82; border-color: #6b2420; }
+body[data-theme="dark"] .status-limited { background-color: #3a2a0a; color: #fdc76a; border-color: #6b4d14; }
+body[data-theme="dark"] .status-check { background-color: #0f2140; color: #8ab4f8; border-color: #26437a; }
+@media (prefers-color-scheme: dark) {
+    body:not([data-theme="light"]) .status-available { background-color: #0d2e1a; color: #7fd99a; border-color: #1f5a33; }
+    body:not([data-theme="light"]) .status-unavailable { background-color: #3a1210; color: #f28b82; border-color: #6b2420; }
+    body:not([data-theme="light"]) .status-limited { background-color: #3a2a0a; color: #fdc76a; border-color: #6b4d14; }
+    body:not([data-theme="light"]) .status-check { background-color: #0f2140; color: #8ab4f8; border-color: #26437a; }
 }

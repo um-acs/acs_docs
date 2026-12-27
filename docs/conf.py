@@ -56,26 +56,28 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 # The theme to use for HTML and HTML Help pages.  See the documentation for
 # a list of builtin themes.
 #
-html_theme = "sphinx_rtd_theme"
+html_theme = "furo"
+html_title = "IDSC ACS Documentation"
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
 
 html_static_path = ["_static"]
-html_js_files = [
-    "sidebar-toggle.js",
-]
-html_css_files = ['custom.css']
+html_css_files = ["custom.css"]
 
 html_theme_options = {
-    "collapse_navigation": False,
-    "navigation_depth": 5,
-    "titles_only": False,
+    "light_css_variables": {
+        "color-brand-primary": "#005030",
+        "color-brand-content": "#005030",
+    },
+    "dark_css_variables": {
+        "color-brand-primary": "#4fb38a",
+        "color-brand-content": "#4fb38a",
+    },
+    "source_repository": "https://github.com/um-acs/acs_docs/",
+    "source_branch": "master",
+    "source_directory": "docs/",
 }
-
-
-
-
 
 autosectionlabel_prefix_document = True
