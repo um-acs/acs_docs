@@ -13,9 +13,13 @@ How do I reset my IDSC password?
 How do I get IDSC cluster resources?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Resources on Triton and Pegasus are allocated by project. Contact your PI for
-access to their project's resources, or request a new project here:
-https://idsc.miami.edu/project-request
+Resources on Triton and Pegasus are allocated by project. If you are joining an
+existing project, contact the project owner. If your team needs a new project,
+the PI or faculty member submits a
+`Project Request <https://idsc.miami.edu/project-request>`__ and waits for
+approval. Once you have an approved project, submit your individual
+`Account Request <https://idsc.miami.edu/account-request>`__.
+See :ref:`get-hpc-access` for both paths.
 
 How do I use IDSC cluster resources?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

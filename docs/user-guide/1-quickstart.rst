@@ -55,6 +55,8 @@ You need:
 - a connection method provided for your account, such as the University of
   Miami network, VPN, or a configured SSH jump host.
 
+If you need a project or an IDSC account, see :ref:`get-hpc-access`.
+
 In the commands below:
 
 - replace ``<username>`` with the username associated with your IDSC account;

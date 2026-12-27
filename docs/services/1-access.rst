@@ -76,9 +76,9 @@ Windows
 Connect using a terminal emulator like PuTTY
 (`www.putty.org <http://www.putty.org>`__)
 
-Log into IDSC servers with the appropriate account credentials.  Pegasus example::
+Use your CaneID as the username in PuTTY. Pegasus example::
 
-    username@pegasus2.ccs.miami.edu (optional username @ host)
+    <CaneID>@pegasus2.idsc.miami.edu
     22 (port)
     SSH (connection type)
 
@@ -89,7 +89,7 @@ Log into IDSC servers with the appropriate account credentials.  Pegasus example
 
 Triton example::
 
-    username@t2.idsc.miami.edu (optional username @ host)
+    <CaneID>@t2.idsc.miami.edu
     22 (port)
     SSH (connection type)
 
@@ -98,27 +98,16 @@ Mac and Linux
 
 Connect with the Terminal program, included with the Operating Systems.
 
-Log into IDSC servers with the approprite acount credentials.  Pegasus example::
+Replace ``<CaneID>`` with your CaneID before running the command. Pegasus
+example::
 
-    bash-4.1$ ssh username@pegasus2.ccs.miami.edu
-    username@pegasus.ccs.miami.edu’s password:
-
-or SSH without account credentials to be prompted::
-
-    bash-4.1$ ssh pegasus2.ccs.miami.edu
-    login as: username
-    username@pegasus2.ccs.miami.edu's password:
+    ssh <CaneID>@pegasus2.idsc.miami.edu
 
 Triton example::
 
-    bash-4.1$ ssh username@t2.idsc.miami.edu
-    username@t2.idsc.miami.edu’s password:
+    ssh <CaneID>@t2.idsc.miami.edu
 
-or SSH without account credentials to be prompted::
-
-    bash-4.1$ ssh t2.idsc.miami.edu
-    login as: username
-    username@t2.idsc.miami.edu's password:
+If SSH prompts for a password, enter your IDSC password.
 
 To use SSH key pairs to authenticate, see Tutorial below:
 https://phoenixnap.com/kb/how-to-generate-ssh-key-centos-7
@@ -134,7 +123,7 @@ In the opened config file, add the following block (modify placeholders accordin
     ::
 
         Host <preferred-host-alias>
-            HostName pegasus2.ccs.miami.edu
+            HostName pegasus2.idsc.miami.edu
             User <your-username>
 
 Save and close the file. Note that the ``Host`` value is an alias you will use later to connect from VS Code.

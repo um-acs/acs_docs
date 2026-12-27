@@ -9,7 +9,23 @@ Project-based resource allocation also gives researchers the ability to request 
 Any University of Miami faculty member or Principal Investigator (PI) can request a new project. 
 All members of a project share that project’s resource allocations.
 
-To join a project, contact the project owner. PIs and faculty, request new `IDSC Projects Request <https://idsc.miami.edu/project-request>`_ (https://idsc.miami.edu/project-request)
+.. _get-hpc-access:
+
+Get HPC access
+--------------
+
+**Joining an existing project:** Contact the project owner. If you need an
+IDSC account, submit an individual
+`Account Request <https://idsc.miami.edu/account-request>`__ for that approved
+project. You do not need to request a new project.
+
+**Starting a new project:** The PI or faculty member submits a
+`Project Request <https://idsc.miami.edu/project-request>`__. Wait for project
+approval before submitting an individual
+`Account Request <https://idsc.miami.edu/account-request>`__ for the project.
+
+If you are unsure which project to use or how to request an account, contact
+`HPC Support <https://hpc.idsc.miami.edu/>`_.
 
 **Using projects in computing jobs**
 

@@ -13,13 +13,17 @@ Checkout the documentation on :ref:`g-projects` for more information.
 How do I join a project?
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-Contact the project owner. See <:ref:`g-projects`> for more info.
+Contact the project owner. If you need an IDSC account, submit an individual
+`Account Request <https://idsc.miami.edu/account-request>`__ for that approved
+project. See :ref:`get-hpc-access`.
 
 How do I request a new project?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Any PI or faculty member may request a new project : 
-`IDSC Project Registration Form <https://idsc.miami.edu/project-request>`__
+Any PI or faculty member may submit a
+`Project Request <https://idsc.miami.edu/project-request>`__. Wait for project
+approval before submitting an individual
+`Account Request <https://idsc.miami.edu/account-request>`__.
 
 When will my project be created?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
